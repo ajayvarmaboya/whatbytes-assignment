@@ -71,3 +71,17 @@ Playwright uses the production build and tests live search, combined filters, UR
 ## Scope
 
 This is a frontend assessment demo, not a real store. All prices, descriptions and ratings are sample content. No purchase, payment or personal data processing occurs.
+
+## Screenshots
+
+### Desktop catalogue
+![Desktop product catalogue](docs/screenshots/home.png)
+
+### Product detail
+![Product detail](docs/screenshots/product.png)
+
+### Shopping cart
+![Shopping cart](docs/screenshots/cart.png)
+
+### Mobile catalogue
+[View mobile screenshot](docs/screenshots/mobile.png)
