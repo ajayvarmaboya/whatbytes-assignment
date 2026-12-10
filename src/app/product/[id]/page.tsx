@@ -7,6 +7,7 @@ import { ChevronLeft, Star } from "lucide-react";
 import { getProduct, money, products } from "@/data/products";
 
 type Props = {params: Promise<{id:string}>};
+export const dynamicParams = false;
 
 export function generateStaticParams() {
   return products.map(product => ({id:product.id}));
