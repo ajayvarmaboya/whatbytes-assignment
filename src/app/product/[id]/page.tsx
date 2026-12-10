@@ -1,3 +1,4 @@
+import { ProductPurchase } from "@/components/ProductPurchase";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -31,7 +32,7 @@ export default async function ProductPage({params}:Props) {
         </div>
         <p className="mb-6 text-base leading-relaxed text-slate-700">{product.description}</p>
         <p className="font-semibold">Category</p><p className="mb-6 mt-1 capitalize text-slate-700">{product.category}</p>
-        <p className="text-sm text-slate-600">Demo catalogue product</p>
+        <ProductPurchase productId={product.id}/>
       </div>
     </article>
   </main>;
