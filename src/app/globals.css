@@ -10,3 +10,6 @@ html { scroll-behavior: smooth; }
 body { background: var(--color-shop-bg); color: #101d2e; font-family: Arial, Helvetica, sans-serif; }
 button:not(:disabled), input[type="range"] { cursor: pointer; }
 :focus-visible { outline: 3px solid #f5b942; outline-offset: 3px; }
+.dual-range { appearance: none; background: transparent; height: 20px; pointer-events: none; }
+.dual-range::-webkit-slider-thumb { appearance: none; width: 15px; height: 15px; background: white; border: 1px solid #074686; border-radius: 50%; pointer-events: auto; cursor: ew-resize; }
+.dual-range::-moz-range-thumb { width: 15px; height: 15px; background: white; border: 1px solid #074686; border-radius: 50%; pointer-events: auto; cursor: ew-resize; }
