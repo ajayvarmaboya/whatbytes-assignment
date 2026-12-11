@@ -4,7 +4,7 @@ A responsive demo e-commerce storefront inspired by the supplied assignment refe
 
 ## Live deployment
 
-**Pending:** deploy this repository to Vercel and replace this line with the verified production URL before submitting the assignment. No deployment URL has been invented.
+[View live storefront on Vercel](https://whatbytes-assignment-dusky.vercel.app/)
 
 ## Run locally
 
@@ -41,7 +41,7 @@ tests/            Playwright end-to-end browser scenarios
 
 The URL is the source of truth for search/filter state. Category changes push history entries; typing and slider updates replace the current history entry to avoid excessive navigation entries. Cart state lives separately in Zustand. Product IDs map to trusted catalogue prices.
 
-The reference contains a shoe image labelled as headphones and does not list any Home product. The demo corrects that mismatch with an original headphone illustration and adds a lamp to make the Home filter useful. The phone is highlighted in the unfiltered desktop grid. Seven product image crops are from the provided assignment reference; two are original SVG illustrations. Social icons and guest profile are non-operational demo visuals; authentication, payment and backend functionality are out of scope.
+The catalogue contains exactly the eight reference products; selecting Home displays an empty state. The reference includes a shoe image labelled Wireless Headphones, which is retained to match the supplied mockup. The phone is highlighted in the unfiltered desktop grid. Product image crops are from the supplied assignment reference. Social icons and guest profile are non-operational demo visuals; authentication, payment and backend functionality are out of scope.
 
 ## Verification
 
@@ -65,8 +65,7 @@ Playwright uses the production build and tests live search, combined filters, UR
    ```
 3. Import the repository in Vercel, select the Next.js preset, and deploy (no secrets required).
 4. Open the deployed site and confirm all routes, images and cart interactions work.
-5. Replace the Pending line under Live deployment above with the verified URL.
-6. Commit and push the README update, then submit the public repository link, live URL and your resume via Reply All.
+5. Confirm that the production URL in this README matches the live site.
 
 ## Scope
 
@@ -74,14 +73,8 @@ This is a frontend assessment demo, not a real store. All prices, descriptions a
 
 ## Screenshots
 
-### Desktop catalogue
-![Desktop product catalogue](docs/screenshots/home.png)
-
 ### Product detail
 ![Product detail](docs/screenshots/product.png)
 
 ### Shopping cart
 ![Shopping cart](docs/screenshots/cart.png)
-
-### Mobile catalogue
-[View mobile screenshot](docs/screenshots/mobile.png)
